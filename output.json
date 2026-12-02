@@ -7,6 +7,12 @@
       "active": true
     },
     {
+      "key": "zycom",
+      "name": "360���源",
+      "api": "https://360zyzz.com/api.php/provide/vod",
+      "active": true
+    },
+    {
       "key": "iqiyizyapicom",
       "name": "爱奇艺",
       "api": "https://iqiyizyapi.com/api.php/provide/vod",
@@ -106,12 +112,6 @@
       "key": "jinyingzycom",
       "name": "金鹰点播",
       "api": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
-      "active": true
-    },
-    {
-      "key": "wwwjingpinxcom",
-      "name": "精品资源",
-      "api": "https://www.jingpinx.com/api.php/provide/vod",
       "active": true
     },
     {
@@ -337,9 +337,9 @@
       "active": true
     },
     {
-      "key": "zycom",
-      "name": "���360资源",
-      "api": "https://360zyzz.com/api.php/provide/vod",
+      "key": "wwwjingpinxcom",
+      "name": "����精品资源",
+      "api": "https://www.jingpinx.com/api.php/provide/vod",
       "active": true
     }
   ]
