@@ -13,7 +13,7 @@ https://liyouzi80.github.io/donggua-json/output.json
 ## 📊 当前状态
 
 - 可用站点数：**58**
-- 最近更新时间：**2026-12-10T19:45:20.796Z**
+- 最近更新时间：**2026-12-11T20:29:10.498Z**
 - 自动维护：GitHub Actions
 
 ---
