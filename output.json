@@ -19,6 +19,18 @@
       "active": true
     },
     {
+      "key": "aosikazycom",
+      "name": "奥斯卡",
+      "api": "https://aosikazy.com/api.php/provide/vod",
+      "active": true
+    },
+    {
+      "key": "wwwkxgavcom",
+      "name": "白嫖资源",
+      "api": "https://www.kxgav.com/api/json.php",
+      "active": true
+    },
+    {
       "key": "bfzytv",
       "name": "暴风资源",
       "api": "https://bfzyapi.com/api.php/provide/vod",
@@ -79,6 +91,12 @@
       "active": true
     },
     {
+      "key": "hsckzyxyz",
+      "name": "黄色仓库",
+      "api": "https://hsckzy.xyz/api.php/provide/vod",
+      "active": true
+    },
+    {
       "key": "wwwpgxdycom",
       "name": "黄AVZY",
       "api": "https://www.pgxdy.com/api/json.php",
@@ -94,12 +112,6 @@
       "key": "jinyingzycom",
       "name": "金鹰点播",
       "api": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
-      "active": true
-    },
-    {
-      "key": "wwwjingpinxcom",
-      "name": "精品资源",
-      "api": "https://www.jingpinx.com/api.php/provide/vod",
       "active": true
     },
     {
@@ -331,9 +343,9 @@
       "active": true
     },
     {
-      "key": "wwwkxgavcom",
-      "name": "����白嫖资源",
-      "api": "https://www.kxgav.com/api/json.php",
+      "key": "wwwjingpinxcom",
+      "name": "����精品资源",
+      "api": "https://www.jingpinx.com/api.php/provide/vod",
       "active": true
     }
   ]
