@@ -19,6 +19,18 @@
       "active": true
     },
     {
+      "key": "aosikazycom",
+      "name": "奥斯卡",
+      "api": "https://aosikazy.com/api.php/provide/vod",
+      "active": true
+    },
+    {
+      "key": "wwwkxgavcom",
+      "name": "白嫖资源",
+      "api": "https://www.kxgav.com/api/json.php",
+      "active": true
+    },
+    {
       "key": "bfzytv",
       "name": "暴风资源",
       "api": "https://bfzyapi.com/api.php/provide/vod",
@@ -28,6 +40,18 @@
       "key": "apidanaizicom",
       "name": "大奶子",
       "api": "https://apidanaizi.com/api.php/provide/vod",
+      "active": true
+    },
+    {
+      "key": "didizycom",
+      "name": "滴滴资源",
+      "api": "https://api.ddapi.cc/api.php/provide/vod",
+      "active": true
+    },
+    {
+      "key": "doudouzycom",
+      "name": "豆豆资源",
+      "api": "https://api.douapi.cc/api.php/provide/vod",
       "active": true
     },
     {
@@ -49,6 +73,12 @@
       "active": true
     },
     {
+      "key": "heiliaozycc",
+      "name": "黑料资源",
+      "api": "https://www.heiliaozyapi.com/api.php/provide/vod",
+      "active": true
+    },
+    {
       "key": "wwwhongniuzycom",
       "name": "红牛资源",
       "api": "https://www.hongniuzy2.com/api.php/provide/vod",
@@ -64,6 +94,12 @@
       "key": "hsckzyxyz",
       "name": "黄色仓库",
       "api": "https://hsckzy.xyz/api.php/provide/vod",
+      "active": true
+    },
+    {
+      "key": "wwwpgxdycom",
+      "name": "黄AVZY",
+      "api": "https://www.pgxdy.com/api/json.php",
       "active": true
     },
     {
@@ -85,9 +121,21 @@
       "active": true
     },
     {
+      "key": "apiljcom",
+      "name": "辣椒资源",
+      "api": "https://apilj.com/api.php/provide/vod",
+      "active": true
+    },
+    {
       "key": "apilsbzycom",
       "name": "老色逼",
       "api": "https://apilsbzy1.com/api.php/provide/vod",
+      "active": true
+    },
+    {
+      "key": "lbapicom",
+      "name": "乐播资源",
+      "api": "https://lbapi9.com/api.php/provide/vod",
       "active": true
     },
     {
@@ -115,6 +163,12 @@
       "active": true
     },
     {
+      "key": "wwwmsniicom",
+      "name": "美少女",
+      "api": "https://www.msnii.com/api/json.php",
+      "active": true
+    },
+    {
       "key": "caijimoduapicc",
       "name": "魔都动漫",
       "api": "https://caiji.moduapi.cc/api.php/provide/vod",
@@ -127,9 +181,33 @@
       "active": true
     },
     {
+      "key": "naixxzycom",
+      "name": "奶香资源",
+      "api": "https://Naixxzy.com/api.php/provide/vod",
+      "active": true
+    },
+    {
       "key": "wwwryzywcom",
       "name": "如意资源",
       "api": "https://cj.rycjapi.com/api.php/provide/vod",
+      "active": true
+    },
+    {
+      "key": "semaozycom",
+      "name": "色猫资源",
+      "api": "https://caiji.semaozy.net/inc/apijson_vod.php/provide/vod",
+      "active": true
+    },
+    {
+      "key": "slapibfcom",
+      "name": "森林资源",
+      "api": "https://beiyong.slapibf.com/api.php/provide/vod",
+      "active": true
+    },
+    {
+      "key": "shayuapicom",
+      "name": "鲨鱼资源",
+      "api": "https://shayuapi.com/api.php/provide/vod",
       "active": true
     },
     {
@@ -148,6 +226,18 @@
       "key": "suonizynet",
       "name": "索尼资源",
       "api": "https://suoniapi.com/api.php/provide/vod",
+      "active": true
+    },
+    {
+      "key": "thzyme",
+      "name": "桃花资源",
+      "api": "https://thzy1.me/api.php/provide/vod",
+      "active": true
+    },
+    {
+      "key": "wolongzywcom",
+      "name": "卧龙资源",
+      "api": "https://wolongzyw.com/api.php/provide/vod",
       "active": true
     },
     {
@@ -172,6 +262,12 @@
       "key": "xinlangapicom",
       "name": "新浪资源",
       "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
+      "active": true
+    },
+    {
+      "key": "xingbacom",
+      "name": "杏吧资源",
+      "api": "https://xingba222.com/api.php/provide/vod",
       "active": true
     },
     {
@@ -211,6 +307,12 @@
       "active": true
     },
     {
+      "key": "ckzyme",
+      "name": "CK资源",
+      "api": "https://ckzy.me/api.php/provide/vod",
+      "active": true
+    },
+    {
       "key": "ikunzycom",
       "name": "iKun资源",
       "api": "https://ikunzyapi.com/api.php/provide/vod",
@@ -226,6 +328,12 @@
       "key": "apiukuapicom",
       "name": "U酷影视",
       "api": "https://api.ukuapi88.com/api.php/provide/vod",
+      "active": true
+    },
+    {
+      "key": "wwwjingpinxcom",
+      "name": "����精品资源",
+      "api": "https://www.jingpinx.com/api.php/provide/vod",
       "active": true
     }
   ]
