@@ -265,6 +265,12 @@
       "active": true
     },
     {
+      "key": "xiaojizylive",
+      "name": "小鸡资源",
+      "api": "https://api.xiaojizy.live/provide/vod",
+      "active": true
+    },
+    {
       "key": "xinlangapicom",
       "name": "新浪资源",
       "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
