@@ -127,12 +127,6 @@
       "active": true
     },
     {
-      "key": "apilsbzycom",
-      "name": "老色逼",
-      "api": "https://apilsbzy1.com/api.php/provide/vod",
-      "active": true
-    },
-    {
       "key": "lbapicom",
       "name": "乐播资源",
       "api": "https://lbapi9.com/api.php/provide/vod",
@@ -154,6 +148,12 @@
       "key": "mdme",
       "name": "麻豆视频",
       "api": "https://91md.me/api.php/provide/vod",
+      "active": true
+    },
+    {
+      "key": "wwwmaoyanzycom",
+      "name": "猫眼资源",
+      "api": "https://api.maoyanapi.top/api.php/provide/vod",
       "active": true
     },
     {
@@ -298,12 +298,6 @@
       "key": "zykcom",
       "name": "优质资源",
       "api": "https://api.yzzy-api.com/inc/apijson.php",
-      "active": true
-    },
-    {
-      "key": "apiyutucom",
-      "name": "玉兔资源",
-      "api": "https://apiyutu.com/api.php/provide/vod",
       "active": true
     },
     {
